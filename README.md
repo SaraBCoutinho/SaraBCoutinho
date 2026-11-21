@@ -22,15 +22,6 @@ Welcome here! A little bit:
   - 💻 if you are searching for the project Pesquisa_Mestrado, it is placed in HSFN repository.
  
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <br/><br/>
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com/?user=SaraBCoutinho&theme=dark" alt="GitHub Streak"/></a>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=SaraBCoutinho&label=Profile%20views&style=for-the-badge&color=1f2428" alt="Profile views"/>
-</div>
-
 ---
 
 ### 🧰 Tecnologias
