@@ -24,24 +24,24 @@ Welcome here! A little bit:
 
 ---
 
-### 🧰 Tecnologias
+### 🧰 Tech Stack
 
-<div align="center">
+<div align="left">
 
-<h4>Linguagens</h4>
+<h4>Languages</h4>
 <div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" title="C++"/>
 </div>
 
-<h4>LLMs, Agentes & IA Generativa</h4>
+<h4>LLMs, Agents & Generative AI</h4>
 <div>
   <img src="https://cdn.simpleicons.org/langchain" height="40" alt="LangChain" title="LangChain"/>
   <img src="https://cdn.simpleicons.org/langgraph" height="40" alt="LangGraph" title="LangGraph"/>
   <img src="https://cdn.simpleicons.org/huggingface" height="40" alt="Hugging Face" title="Hugging Face"/>
 </div>
 
-<h4>Machine Learning & Ciência de Dados</h4>
+<h4>Machine Learning & Data Science</h4>
 <div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="Scikit-learn" title="Scikit-learn"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="Pandas" title="Pandas"/>
@@ -50,7 +50,7 @@ Welcome here! A little bit:
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="Jupyter" title="Jupyter"/>
 </div>
 
-<h4>MLOps, CI/CD & Plataforma</h4>
+<h4>MLOps, CI/CD & Plataform</h4>
 <div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker"/>
   <img src="https://cdn.simpleicons.org/mlflow" height="40" alt="MLflow" title="MLflow"/>
