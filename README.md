@@ -3,7 +3,7 @@
 
 # Hi there! 👋
 
-**Data & AI | Machine Learning | Generative AI | Applied Research**
+**Data & AI | Machine Learning | Generative AI | Agentic AI | Applied Research**
 
 Welcome to my GitHub! Here, I share projects, research, 
 and experiments involving Data Science and Artificial Intelligence.
